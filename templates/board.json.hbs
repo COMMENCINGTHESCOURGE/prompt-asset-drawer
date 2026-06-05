@@ -1,0 +1,16 @@
+{{!-- Reference board for asset style — writer-only context, drawer consumes this --}}
+{
+  "title": "{{title}}",
+  "aspectRatio": "{{aspectRatio}}",
+  "colorTokens": {{json colorTokens}},
+  "composition": [
+    {{#each composition}}
+    { "label": "{{label}}", "note": "{{note}}" }
+    {{/each}}
+  ],
+  "styleReferences": [
+    {{#each styleReferences}}
+    { "source": "{{source}}", "why": "{{why}}" }
+    {{/each}}
+  ]
+}
